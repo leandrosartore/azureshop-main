@@ -264,7 +264,7 @@ Copilot **não provisiona recursos Azure, não executa migração sozinho e não
    ```
 
 5. Compare a resposta com os arquivos reais:
-   - `package.json`: Node `>=20`, `npm start` executa `node src/server.js`, `npm test` executa `node --test`;
+   - `package.json`: Node `>=22`, `npm start` executa `node src/server.js`, `npm test` executa `node --test`;
    - `src/app.js`: health em `/api/health`;
    - `src/config.js`: banco padrão SQLite e variáveis Azure SQL;
    - `Dockerfile`: porta 3000 e Node 22 na imagem.
