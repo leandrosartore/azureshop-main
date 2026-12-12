@@ -39,12 +39,13 @@ resource "azurerm_linux_web_app" "this" {
     always_on                         = false
 
     application_stack {
-      node_version = "20-lts"
+      node_version = "22-lts"
     }
   }
 
   app_settings = {
     APP_ENV                             = "azure"
+    NODE_ENV                            = "production"
     DB_PROVIDER                         = "sqlite"
     SQLITE_PATH                         = "/home/data/loja.db"
     WEBSITE_RUN_FROM_PACKAGE            = "0"
